@@ -1039,6 +1039,19 @@ svg {
   fill: var(--muted);
 }
 
+/* Grafik penuh diperkecil oleh viewBox-nya sendiri; naikkan ukuran huruf agar tetap terbaca. */
+.spend-chart:not(.is-compact) .c-axis {
+  font-size: 13.5px;
+}
+
+.spend-chart:not(.is-compact) .c-label {
+  font-size: 16px;
+}
+
+.spend-chart:not(.is-compact) .c-value {
+  font-size: 14.5px;
+}
+
 .spend-chart.is-compact .c-label {
   font-size: 12px;
 }
